@@ -21,7 +21,7 @@ cp .env.example .env
 # Edit .env: ADMIN_PASSWORD and JWT_SECRET must be changed, or the backend will not start.
 docker compose up --build
 ```
-Open http://localhost:8080 and sign in with the username and password from `.env`.
+Open http://localhost:8081 and sign in with the username and password from `.env`.
 Stop with `docker compose down`. Data stays in the `mongo-data` volume (`down -v` deletes it).
 
 ## Run locally
